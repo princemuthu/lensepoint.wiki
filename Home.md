@@ -2,7 +2,8 @@ Welcome to the lensepoint wiki!
 
 
 # My menu
-### * [Home][home]
+
+* [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
