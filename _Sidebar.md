@@ -1,7 +1,7 @@
   * [UI Technologies](./Home)
     * [CSS](./Home_CSS)
     * [HTML](./Home_HTML)
-    * [JS](./Home_JavaScript)
+    * [JavaScript](./Home_JavaScript)
   * [SCSS](./SCSS)
     * [Tips](./SCSS_Tips)
 
