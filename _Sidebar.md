@@ -1,4 +1,4 @@
-  * [UI Technologies and Concepts](./Home)
+  * [UI Technologies](./Home)
     * [CSS](./Home_CSS)
     * [HTML](./Home_HTML)
     * [JS](./Home_JS)
