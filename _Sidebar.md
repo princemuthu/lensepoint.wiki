@@ -1,4 +1,7 @@
   * [Home](./Home)
+    * [CSS](./Home_CSS)
+    * [HTML](./Home_HTML)
+    * [JS](./Home_JS)
   * [SCSS](./SCSS)
 
 
