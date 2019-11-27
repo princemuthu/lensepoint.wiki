@@ -1,0 +1,3 @@
+Javascript content here...
+
+JavaScript (aka ECMAScript) is an object-oriented prototype-based scripting language. JavaScript is loosely typed so we don't need to declare variable types.
