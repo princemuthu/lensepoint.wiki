@@ -1,8 +1,6 @@
 Welcome to the lensepoint wiki!
 
 
-# UI Technologies
-
 # Contents
 
 1. [Browser Development](#Browser-Development)
